@@ -428,6 +428,83 @@
         }
     </style>
     <script src="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c%2F66ba5a08efe71070f98dd10a%2F682b487fc4445c00b50dea46%2F92d7p19192-1.1.1.js" type="text/javascript"></script>
+ <style>
+    /* Override red banner background */
+    .green-banner {
+      background-color: #074139 !important;
+    }
+
+    /* Make slide a positioning context */
+    .swiper-slide.awards-slide {
+      position: relative;
+    }
+
+    /* Center text perfectly */
+    .awards-slider-text {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+
+      text-align: center;
+      width: 90%;
+
+      color: white;
+      z-index: 3;
+      pointer-events: none;
+
+      /* Optional: smoother readability */
+      text-shadow: 0 8px 30px rgba(0,0,0,0.6);
+    }
+    #to-put-is-simply-section .red-banner-slider div { color: #ffffff !important; }
+
+    #to-put-is-simply-section .red-banner-text .text-70-125 { color: #ffffff !important; }
+
+    /* Full screen green section */
+
+    .real-result-comment-text {
+  color: #074139 !important;
+}
+
+.story-author-name,
+.story-author-company {
+  color: #074139 !important;
+}
+
+/* Header must not clip logo */
+.header {
+  overflow: visible;
+}
+
+/* Header link wrapper */
+.header .w-inline-block {
+  display: flex;
+  align-items: center;
+}
+
+/* Logo container */
+.logo-tablet-desktop {
+  display: flex;
+  align-items: center;
+  height: 48px;          /* matches PLATFORM header height */
+  overflow: visible;
+}
+
+/* ✅ IMAGE LOGO CONTROL (THIS IS THE KEY FIX) */
+.header-logo-svg {
+  height: 40px;          /* 👈 SAME SIZE AS PLATFORM LOGO */
+  width: auto;
+  display: block;
+  max-height: none;  /* 🔥 removes hidden clamp */
+  max-width: none;
+}
+
+
+
+  </style>
+</head>
+</head>
+</head>
 </head>
 
 <body>
@@ -1468,17 +1545,15 @@
     <div id="start-sections-wrapper" class="start-sections-wrapper">
         <div class="start-sections-sticky">
             <div class="section welcome">
-                <header data-wf--header--variant="base" class="header"><a href="#" class="w-inline-block"><img src="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67574c709db839823390fadd_mark-end.svg" loading="lazy" width="32" height="32" alt="" class="mob-logo"/><div class="logo-tablet-desktop w-embed"><svg width="154" height="40" viewBox="0 0 154 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path fill-rule="evenodd" clip-rule="evenodd" d="M19.8157 5C11.7475 5 5.20589 11.715 5.20589 20C5.20589 28.2838 11.7475 35 19.8157 35C27.884 35 34.4256 28.2838 34.4256 20C34.4256 11.715 27.884 5 19.8157 5ZM19.8158 37.5C10.4021 37.5 2.77091 29.6625 2.77091 20C2.77091 10.335 10.4021 2.5 19.8158 2.5C29.2269 2.5 36.8606 10.335 36.8606 20C36.8606 29.6625 29.2269 37.5 19.8158 37.5ZM19.8157 0C9.05802 0 0.335938 8.95375 0.335938 20C0.335938 31.045 9.05802 40 19.8157 40C30.5735 40 39.2956 31.045 39.2956 20C39.2956 8.95375 30.5735 0 19.8157 0Z" fill="#DE2F2D"/>
-<path d="M141.75 13.1211H137.844V26.6695H140.053V14.8855L143.515 26.6695H146.875L150.319 14.8896V26.6695H152.528V13.1211H148.695L145.223 25.3801L141.75 13.1211Z" fill="currentColor"/>
-<path fill-rule="evenodd" clip-rule="evenodd" d="M129.898 13.1211H124.797V26.6695H127.061V21.4444H129.438C129.836 21.4444 130.138 21.4881 130.351 21.5688L130.353 21.5695C130.575 21.6489 130.764 21.7911 130.922 21.9999L130.927 22.0058C131.099 22.2065 131.29 22.5274 131.496 22.9762L133.276 26.6695H135.886L133.882 22.7515C133.465 21.9339 133.118 21.3515 132.839 21.0132C132.669 20.7992 132.479 20.6285 132.269 20.5029C133.185 20.3585 133.893 20.0082 134.38 19.4403C134.955 18.7714 135.237 17.8972 135.237 16.8301C135.237 15.4773 134.77 14.5047 133.816 13.9488C132.884 13.3925 131.573 13.1211 129.898 13.1211ZM127.061 19.5345V15.1442H129.898C130.628 15.1442 131.211 15.2006 131.651 15.3104C132.081 15.4177 132.411 15.6301 132.649 15.9448L132.651 15.9466C132.883 16.2419 133.009 16.699 133.009 17.3394C133.009 17.966 132.883 18.4248 132.649 18.7339L132.647 18.7363C132.422 19.0483 132.093 19.2607 131.651 19.3683C131.211 19.4782 130.628 19.5345 129.898 19.5345H127.061Z" fill="currentColor"/>
-<path fill-rule="evenodd" clip-rule="evenodd" d="M116.025 12.9102C114.732 12.9102 113.601 13.2103 112.636 13.815C111.672 14.4187 110.934 15.2542 110.422 16.3185C109.911 17.3814 109.656 18.5701 109.656 19.8824C109.656 21.2071 109.911 22.4022 110.422 23.4652C110.934 24.5167 111.672 25.3521 112.635 25.9681C113.6 26.5728 114.732 26.8735 116.025 26.8735C117.317 26.8735 118.443 26.5734 119.396 25.9683C120.358 25.3522 121.091 24.5169 121.591 23.4648C122.102 22.4019 122.356 21.2069 122.356 19.8824C122.356 18.5704 122.102 17.3818 121.591 16.3191C121.091 15.2544 120.358 14.4188 119.395 13.815C118.43 13.2104 117.305 12.9102 116.025 12.9102ZM112.959 16.2638C113.654 15.3813 114.669 14.9333 116.025 14.9333C117.368 14.9333 118.377 15.381 119.072 16.2638C119.772 17.1535 120.128 18.3553 120.128 19.8824C120.128 21.4224 119.772 22.6303 119.072 23.5198C118.389 24.4016 117.38 24.8504 116.025 24.8504C114.669 24.8504 113.654 24.4025 112.96 23.5202C112.259 22.6177 111.902 21.4093 111.902 19.8824C111.902 18.3553 112.259 17.1535 112.959 16.2638Z" fill="currentColor"/>
-<path d="M107.94 13.1211H98.9141V26.6695H101.123V21.2935H107.223V19.327H101.123V15.1065H107.94V13.1211Z" fill="currentColor"/>
-<path d="M96.9031 13.1211H85.875V15.1065H90.2844V26.6695H92.4937V15.1065H96.9031V13.1211Z" fill="currentColor"/>
-<path fill-rule="evenodd" clip-rule="evenodd" d="M81.7303 13.1211H78.0095L73.5547 26.6695H75.8513L77.4497 21.7651H82.2533L83.8517 26.6695H86.1664L81.7303 13.1211ZM81.6025 19.7797H78.101L79.8601 14.4131L81.6025 19.7797Z" fill="currentColor"/>
-<path d="M65.8812 13.1211H63.6719V25.2618C63.6719 25.6997 63.7887 26.0561 64.0382 26.3122L64.0407 26.3147C64.2905 26.5569 64.6366 26.6695 65.0613 26.6695H71.918V24.6652H65.8812V13.1211Z" fill="currentColor"/>
-<path fill-rule="evenodd" clip-rule="evenodd" d="M55.8875 13.1211H51.7422V26.6695H53.9515V22.331H55.8875C57.7471 22.331 59.1501 21.9904 60.075 21.2881C61.0243 20.5767 61.4842 19.3733 61.4842 17.7166C61.4842 16.0604 61.0245 14.8627 60.0745 14.1636C59.1496 13.4616 57.7468 13.1211 55.8875 13.1211ZM53.9515 20.3456V15.1065H55.961C57.0907 15.1065 57.9206 15.2943 58.4676 15.6527C58.9924 15.9967 59.2749 16.6667 59.2749 17.7166C59.2749 18.766 58.9926 19.4436 58.4663 19.8002C57.9323 20.1577 57.1034 20.3456 55.961 20.3456H53.9515Z" fill="currentColor"/>
-</svg></div></a><a id="say-hello" href="#" class="header-link hidden w-button">Say Hello</a><a href="mailto:hi@plat4m.com" class="header-link">Say Hello</a></header>
+                <header data-wf--header--variant="base" class="header"><a href="#" class="w-inline-block header-logo"><img src="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67574c709db839823390fadd_mark-end.svg" loading="lazy" width="32" height="32" alt="" class="mob-logo"/><div class="logo-tablet-desktop w-embed"><div class="logo-tablet-desktop w-embed">
+  <div class="logo-tablet-desktop">
+  <img
+    src="./assets/obnov logo combined.svg"
+    alt="Obnov Logo"
+    class="header-logo-svg"
+  />
+</div>
+</div></div></a><a id="say-hello" href="#" class="header-link hidden w-button">Say Hello</a><a href="mailto:hi@plat4m.com" class="header-link">Say Hello</a></header>
                 <div data-w-id="0ab1b995-3718-72c7-95af-14b78f6a5b45" class="first-slider-300vh-wrapper-tablet">
                     <div class="first-slider-mob-sticky">
                         <div id="welcome-text" class="container container-big">
@@ -1487,8 +1562,8 @@
                                     <div id="award-winning-lottie-wrapper" class="award-winning-lottie-wrapper"></div>
                                 </div>
                                 <div class="home-h1-wrapper">
-                                    <h1 text-split="" class="text-100-110 we-got-your-covered heading-without-sound">Welcome! <br/>From designers to developers, we&#x27;ve got you covered.</h1>
-                                    <div chars-split="" class="text-100-110 we-got-your-covered-absolute heading-with-sound">Welcome! <br/>From designers to developers, we&#x27;ve got you covered.</div>
+                                    <h1 text-split="" class="text-100-110 we-got-your-covered heading-without-sound">Welcome! <br/>From designers to developers, Obnov got you covered.</h1>
+                                    <div chars-split="" class="text-100-110 we-got-your-covered-absolute heading-with-sound">Welcome! <br/>From designers to developers, Obnov got you covered.</div>
                                 </div>
                             </div>
                         </div>
@@ -1501,42 +1576,79 @@
                                                 <div class="first-slider">
                                                     <div class="first-slider-items">
                                                         <div class="swiper-slide awards-slide">
-                                                            <div data-poster-url="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c%2F6823861bbf033cf0b7090529_Standard_Mode_the_man_blink_with_one_eye%20%281%29-poster-00001.jpg" data-video-urls="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c%2F6823861bbf033cf0b7090529_Standard_Mode_the_man_blink_with_one_eye%20%281%29-transcode.mp4,https://cdn.prod.website-files.com/6753439d3da31c3534ed228c%2F6823861bbf033cf0b7090529_Standard_Mode_the_man_blink_with_one_eye%20%281%29-transcode.webm"
+                                                            <div data-poster-url="./assets/Built by humans.mp4" data-video-urls="./assets/Built by humans.mp4"
                                                                 data-autoplay="true" data-loop="true" data-wf-ignore="true" class="slider-video w-background-video w-background-video-atom"><video id="5644396b-cf16-5d90-4444-4f59ac26d537-video" autoplay="" loop="" style="background-image:url(&quot;https://cdn.prod.website-files.com/6753439d3da31c3534ed228c%2F6823861bbf033cf0b7090529_Standard_Mode_the_man_blink_with_one_eye%20%281%29-poster-00001.jpg&quot;)"
-                                                                    muted="" playsinline="" data-wf-ignore="true" data-object-fit="cover"><source src="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c%2F6823861bbf033cf0b7090529_Standard_Mode_the_man_blink_with_one_eye%20%281%29-transcode.mp4" data-wf-ignore="true"/><source src="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c%2F6823861bbf033cf0b7090529_Standard_Mode_the_man_blink_with_one_eye%20%281%29-transcode.webm" data-wf-ignore="true"/></video></div>
+                                                                    muted="" playsinline="" data-wf-ignore="true" data-object-fit="cover"><source src="./assets/Built by humans.mp4" data-wf-ignore="true"/><source src="assets/Built by humans.mp4" data-wf-ignore="true"/></video></div>
                                                             <div
-                                                                class="awards-slider-text">Made by humans.</div>
+                                                                class="awards-slider-text">Your Digital Growth Partner.</div>
                                                     </div>
                                                     <div class="swiper-slide awards-slide">
-                                                        <div class="awards-slide-main-image"><img src="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/680f204dd3110a6fca214fbd_img-2-big.webp" loading="lazy" sizes="(max-width: 2346px) 100vw, 2346px" srcset="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/680f204dd3110a6fca214fbd_img-2-big-p-500.webp 500w, https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/680f204dd3110a6fca214fbd_img-2-big-p-800.webp 800w, https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/680f204dd3110a6fca214fbd_img-2-big-p-1080.webp 1080w, https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/680f204dd3110a6fca214fbd_img-2-big-p-1600.webp 1600w, https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/680f204dd3110a6fca214fbd_img-2-big-p-2000.webp 2000w, https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/680f204dd3110a6fca214fbd_img-2-big.webp 2346w"
-                                                                alt="" class="slider-image mob-hide" /><img src="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/680f204d902a02fd0b5f82d9_img-2.webp" loading="lazy" sizes="100vw" srcset="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/680f204d902a02fd0b5f82d9_img-2-p-500.webp 500w, https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/680f204d902a02fd0b5f82d9_img-2.webp 680w"
-                                                                alt="" class="slider-image mob-show" /></div>
-                                                        <div class="awards-slider-text text-left">Built to deliver.</div>
+                                                    <div
+                                                        data-poster-url="./assets/Built to create impact.mp4"
+                                                        data-video-urls="./assets/Built to create impact.mp4"
+                                                        data-autoplay="true"
+                                                        data-loop="true"
+                                                        data-wf-ignore="true"
+                                                        class="slider-video w-background-video w-background-video-atom">
+
+                                                        <video
+                                                        autoplay
+                                                        loop
+                                                        muted
+                                                        playsinline
+                                                        data-wf-ignore="true"
+                                                        data-object-fit="cover">
+
+                                                        <source src="./assets/Built to create impact.mp4" type="video/mp4" />
+                                                        </video>
+                                                    </div>
+
+                                                    <div class="awards-slider-text text-left">Built to create impact.</div>
                                                     </div>
                                                     <div class="swiper-slide awards-slide black-slide">
-                                                        <div class="awards-slider-text">Two decades of mastery</div>
-                                                        <div data-poster-url="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c%2F681f83562e5b8c350cf4ce56_red%20anim%201%20loop-poster-00001.jpg" data-video-urls="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c%2F681f83562e5b8c350cf4ce56_red%20anim%201%20loop-transcode.mp4,https://cdn.prod.website-files.com/6753439d3da31c3534ed228c%2F681f83562e5b8c350cf4ce56_red%20anim%201%20loop-transcode.webm"
+                                                        <div class="awards-slider-text">Two decades of proven mastery</div>
+                                                        <div data-poster-url="./assets/Two decades of proven mastery.mp4" data-video-urls="./assets/Two decades of proven mastery.mp4"
                                                             data-autoplay="false" data-loop="false" data-wf-ignore="true" id="two-decades-of-mastery-video" class="slider-video vertical-video two-decades-of-mastery-video w-background-video w-background-video-atom"><video id="e107161b-c96a-9d44-0c60-77173fcf010e-video" style="background-image:url(&quot;https://cdn.prod.website-files.com/6753439d3da31c3534ed228c%2F681f83562e5b8c350cf4ce56_red%20anim%201%20loop-poster-00001.jpg&quot;)"
-                                                                muted="" playsinline="" data-wf-ignore="true" data-object-fit="cover"><source src="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c%2F681f83562e5b8c350cf4ce56_red%20anim%201%20loop-transcode.mp4" data-wf-ignore="true"/><source src="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c%2F681f83562e5b8c350cf4ce56_red%20anim%201%20loop-transcode.webm" data-wf-ignore="true"/></video></div>
+                                                                muted="" playsinline="" data-wf-ignore="true" data-object-fit="cover"><source src="./assets/Two decades of proven mastery.mp4" data-wf-ignore="true"/><source src="./assets/Two decades of proven mastery.mp4" data-wf-ignore="true"/></video></div>
                                                     </div>
                                                     <div class="swiper-slide awards-slide">
-                                                        <div class="awards-slide-main-image"><img src="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/680f213f5fe649b15d7aafc9_img-4-big.webp" loading="lazy" sizes="(max-width: 1758px) 100vw, 1758px" srcset="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/680f213f5fe649b15d7aafc9_img-4-big-p-500.webp 500w, https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/680f213f5fe649b15d7aafc9_img-4-big-p-800.webp 800w, https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/680f213f5fe649b15d7aafc9_img-4-big-p-1080.webp 1080w, https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/680f213f5fe649b15d7aafc9_img-4-big-p-1600.webp 1600w, https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/680f213f5fe649b15d7aafc9_img-4-big.webp 1758w"
-                                                                alt="" class="slider-image mob-hide" /><img src="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/680f213e773d99cf5844fc9a_img-4-small.webp" loading="lazy" sizes="100vw" srcset="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/680f213e773d99cf5844fc9a_img-4-small-p-500.webp 500w, https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/680f213e773d99cf5844fc9a_img-4-small.webp 680w"
-                                                                alt="" class="slider-image mob-show" /></div>
-                                                        <div class="awards-slider-text text-left">Technology <br/>with purpose.</div>
+                                                    <div
+                                                        data-poster-url="./assets/technology with true purpose.mp4"
+                                                        data-video-urls="./assets/technology with true purpose.mp4"
+                                                        data-autoplay="true"
+                                                        data-loop="true"
+                                                        data-wf-ignore="true"
+                                                        class="slider-video w-background-video w-background-video-atom">
+
+                                                        <video
+                                                        autoplay
+                                                        loop
+                                                        muted
+                                                        playsinline
+                                                        data-wf-ignore="true"
+                                                        data-object-fit="cover">
+
+                                                        <source src="./assets/technology with true purpose.mp4" type="video/mp4" />
+                                                        </video>
+                                                    </div>
+
+                                                    <div class="awards-slider-text text-left">
+                                                        Technology with true purpose.
+                                                    </div>
                                                     </div>
                                                     <div class="swiper-slide awards-slide">
-                                                        <div data-poster-url="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c%2F681f83972e5b8c350cf4ec25_MOCKUP%20%20-%20TRUSTED%20WORLDWIDE%20webm-poster-00001.jpg" data-video-urls="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c%2F681f83972e5b8c350cf4ec25_MOCKUP%20%20-%20TRUSTED%20WORLDWIDE%20webm-transcode.mp4,https://cdn.prod.website-files.com/6753439d3da31c3534ed228c%2F681f83972e5b8c350cf4ec25_MOCKUP%20%20-%20TRUSTED%20WORLDWIDE%20webm-transcode.webm"
+                                                        <div data-poster-url="./assets/Trusted Worldwide.mp4" data-video-urls="./assets/Trusted Worldwide.mp4"
                                                             data-autoplay="false" data-loop="true" data-wf-ignore="true" class="slider-video w-background-video w-background-video-atom"><video id="03ea81ae-6afc-d21d-d9a4-bfabf98d0e00-video" loop="" style="background-image:url(&quot;https://cdn.prod.website-files.com/6753439d3da31c3534ed228c%2F681f83972e5b8c350cf4ec25_MOCKUP%20%20-%20TRUSTED%20WORLDWIDE%20webm-poster-00001.jpg&quot;)"
-                                                                muted="" playsinline="" data-wf-ignore="true" data-object-fit="cover"><source src="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c%2F681f83972e5b8c350cf4ec25_MOCKUP%20%20-%20TRUSTED%20WORLDWIDE%20webm-transcode.mp4" data-wf-ignore="true"/><source src="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c%2F681f83972e5b8c350cf4ec25_MOCKUP%20%20-%20TRUSTED%20WORLDWIDE%20webm-transcode.webm" data-wf-ignore="true"/></video></div>
+                                                                muted="" playsinline="" data-wf-ignore="true" data-object-fit="cover"><source src="./assets/Trusted Worldwide.mp4" data-wf-ignore="true"/><source src="./assets/Trusted Worldwide.mp4" data-wf-ignore="true"/></video></div>
                                                         <div
-                                                            class="awards-slider-text text-left"><strong>Trusted</strong>‍<br/>‍<strong>worldwide.</strong></div>
+                                                            class="awards-slider-text text-left"><strong>Trusted Worldwide.</strong></div>
                                                 </div>
                                                 <div class="swiper-slide awards-slide">
                                                     <div class="awards-slide-main-image">
-                                                        <div data-poster-url="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c%2F682385caf4f931987f13fc05_Standard_Mode_the_man_winks_with_one_eye-poster-00001.jpg" data-video-urls="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c%2F682385caf4f931987f13fc05_Standard_Mode_the_man_winks_with_one_eye-transcode.mp4,https://cdn.prod.website-files.com/6753439d3da31c3534ed228c%2F682385caf4f931987f13fc05_Standard_Mode_the_man_winks_with_one_eye-transcode.webm"
+                                                        <div data-poster-url="./assets/Lets explore together.mp4" data-video-urls="./assets/Lets explore together.mp4"
                                                             data-autoplay="false" data-loop="true" data-wf-ignore="true" class="slider-video w-background-video w-background-video-atom"><video id="99bdee1c-d35b-0715-c35b-e099090e5544-video" loop="" style="background-image:url(&quot;https://cdn.prod.website-files.com/6753439d3da31c3534ed228c%2F682385caf4f931987f13fc05_Standard_Mode_the_man_winks_with_one_eye-poster-00001.jpg&quot;)"
-                                                                muted="" playsinline="" data-wf-ignore="true" data-object-fit="cover"><source src="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c%2F682385caf4f931987f13fc05_Standard_Mode_the_man_winks_with_one_eye-transcode.mp4" data-wf-ignore="true"/><source src="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c%2F682385caf4f931987f13fc05_Standard_Mode_the_man_winks_with_one_eye-transcode.webm" data-wf-ignore="true"/></video></div>
+                                                                muted="" playsinline="" data-wf-ignore="true" data-object-fit="cover"><source src="./assets/Lets explore together.mp4" data-wf-ignore="true"/><source src="./assets/Lets explore together.mp4" data-wf-ignore="true"/></video></div>
+                                                                <div class="awards-slider-text text-left"><strong>Let's explore together</strong></div>
                                                     </div>
                                                 </div>
                                             </div>
@@ -1552,9 +1664,9 @@
     </div>
     <div id="to-put-is-simply-section" class="section py-16">
         <div class="container">
-            <div class="red-banner">
+            <div class="red-banner green-banner">
                 <div class="relative red-banner-text">
-                    <div class="text-70-125 heading-without-sound">To put it simply, you can rent our talented experts or an entire team on a short-term or long-term basis to help you design, build, and launch your project.</div>
+                    <div class="text-70-125 heading-without-sound">To put it simply, you can hire our skilled specialists or a complete team for short-term or long-term needs, supporting you to design, develop, and successfully launch your product with confidence.</div>
                     <div chars-split="" class="text-70-125 heading-with-sound to-put-it-simply">To put it simply, you can rent our talented experts or an entire team on a short-term or long-term basis to help you design, build, and launch your project.</div>
                 </div>
                 <div data-w-id="4f82c991-1c7f-4c14-e60d-6c89dc8a5da5" class="red-banner-slider-wrapper animate-infinite-scroll">
@@ -1569,6 +1681,8 @@
                             <div>Back-End Development.</div>
                             <div>AI Integration.</div>
                             <div>Motion Design.</div>
+                            <div>Mobile App Development.</div>
+                            <div>Software Development.</div>
                         </div>
                         <div class="red-banner-slider">
                             <div>UX Design.</div>
@@ -1580,6 +1694,8 @@
                             <div>Back-End Development.</div>
                             <div>AI Integration.</div>
                             <div>Motion Design.</div>
+                            <div>Mobile App Development.</div>
+                            <div>Software Development.</div>
                         </div>
                     </div>
                 </div>
@@ -1595,7 +1711,7 @@
                     <div class="video-content"><img src="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/680a901d8a13f1e5fde2ad43_Rectangle%202998.webp" loading="lazy" width="3072" alt="" class="video-image" />
                         <div class="main-bg-video w-embed w-iframe">
                             <div style="position: absolute; padding-top: 56.25%; height: 100%; left:50%; aspect-ratio: 16 / 8; transform:translate(-50%, 0)">
-                                <iframe src="https://customer-j8bvl4tyugwnzh2g.cloudflarestream.com/f68d781761ff209c18f71171d7182b7b/iframe?muted=true&controls=false&loop=true&poster=https%3A%2F%2Fcustomer-j8bvl4tyugwnzh2g.cloudflarestream.com%2Ff68d781761ff209c18f71171d7182b7b%2Fthumbnails%2Fthumbnail.jpg%3Ftime%3D%26height%3D600"
+                                <iframe src="https://www.youtube.com/embed/P_RVPRzaLXY?autoplay=1&mute=1&controls=0&loop=1&playlist=P_RVPRzaLXY&modestbranding=1&rel=0"
                                     loading="lazy" style="border: none; position: absolute; top: 0; left: 0; height: 100%; width: 100%;" allow="accelerometer; gyroscope; encrypted-media; picture-in-picture;" allowfullscreen="false" id="stream-player-showreel"></iframe>
                             </div>
                         </div>
@@ -1609,7 +1725,7 @@
             <div class="our-benefits-content">
                 <div class="content with-two-decades-head">
                     <div class="relative">
-                        <div chars-split="" class="text-70-125 heading-without-sound">With two decades of experience, companies worldwide trusted and hired us to handle various digital aspects of their businesses.</div>
+                        <div chars-split="" class="text-70-125 heading-without-sound">With two decades of expertise, comapnies worldwide have trusted our Bangalore agency to manage digital areas of their businesses.</div>
                         <div chars-split="" class="text-70-125 heading-with-sound">With two decades of experience, companies worldwide trusted and hired us to handle various digital aspects of their businesses.</div>
                     </div>
                 </div>
@@ -1625,7 +1741,7 @@
                                                 <div class="text-48-m-gray">1</div>
                                             </div>
                                             <div class="relative carditem-text">
-                                                <div class="carditem-name">Functional Web and Mobile Apps.</div>
+                                                <div class="carditem-name">Premium Web and Mobile Solutions.</div>
                                                 <div class="carditem-second-name">Instead of frustration on repeat.</div>
                                             </div>
                                         </div>
@@ -1637,7 +1753,7 @@
                                                 <div class="text-48-m-gray">2</div>
                                             </div>
                                             <div class="relative carditem-text">
-                                                <div class="carditem-name">Mindfully Structured Design Systems.</div>
+                                                <div class="carditem-name">Carefully Structured Design Systems</div>
                                                 <div class="carditem-second-name">Instead of aimlessly designed screens.</div>
                                             </div>
                                         </div>
@@ -1649,7 +1765,7 @@
                                                 <div class="text-48-m-gray">3</div>
                                             </div>
                                             <div class="relative carditem-text">
-                                                <div class="carditem-name">Lovely Clickable Design Prototypes.</div>
+                                                <div class="carditem-name">Elegant Clickable Design Prototypes.</div>
                                                 <div class="carditem-second-name">Instead of boring design pitches.</div>
                                             </div>
                                         </div>
@@ -1661,7 +1777,7 @@
                                                 <div class="text-48-m-gray">4</div>
                                             </div>
                                             <div class="relative carditem-text">
-                                                <div class="carditem-name">Awesome Minimum Viable Products - MVP.</div>
+                                                <div class="carditem-name">Outstanding Minimum Viable Products - MVP.</div>
                                                 <div class="carditem-second-name">Instead of abstract plans and promises.</div>
                                             </div>
                                         </div>
@@ -1679,7 +1795,7 @@
                                                 <div class="text-48-m-gray">5</div>
                                             </div>
                                             <div class="relative carditem-text">
-                                                <div class="carditem-name">Efficient Automated Testing.</div>
+                                                <div class="carditem-name">Reliable Automated Testing.</div>
                                                 <div class="carditem-second-name">Instead of time-consuming manual processes.</div>
                                             </div>
                                         </div>
@@ -1691,7 +1807,7 @@
                                                 <div class="text-48-m-gray">6</div>
                                             </div>
                                             <div class="relative carditem-text">
-                                                <div class="carditem-name">Memorable Branding.</div>
+                                                <div class="carditem-name">Iconic Branding.</div>
                                                 <div class="carditem-second-name">Instead of generic and overused templates.</div>
                                             </div>
                                         </div>
@@ -1715,7 +1831,7 @@
                                                 <div class="text-48-m-gray">8</div>
                                             </div>
                                             <div class="relative carditem-text">
-                                                <div class="carditem-name">And plenty of other invisible work.</div>
+                                                <div class="carditem-name">And many other essential invisible efforts.</div>
                                                 <div class="carditem-second-name">And plenty of other invisible work.</div>
                                             </div>
                                         </div>
@@ -1730,7 +1846,7 @@
     </div>
     <div class="section _200_80 we-deliver-section">
         <div class="container container-big relative mob-48">
-            <div class="text-140-100 heading-without-sound">We deliver.<br/>Period.</div>
+            <div class="text-140-100 heading-without-sound">We deliver.<br/>Always.</div>
             <div chars-split="" class="text-140-100 heading-with-sound">We deliver.<br/>Period.</div>
         </div>
     </div>
@@ -1880,7 +1996,7 @@
     <section id="we-collaborate-section" class="section _200_80 bg-black">
         <div class="container">
             <div class="relative we-collaborate-head">
-                <div chars-split="" class="text-80-125 heading-without-sound"><span class="text-meduim-gray">We&#x27;re not just about flashy logos. We collaborate with anyone who values high quality – from local startups to global giants.</span></div>
+                <div chars-split="" class="text-80-125 heading-without-sound"><span class="text-meduim-gray">We&#x27;re not just about fancy visuals. We partner with anyone who values excellence, from local startups to leading global enterprises.</span></div>
                 <div chars-split="" class="text-80-125 heading-with-sound flashy-logos"><span>We&#x27;re not just about flashy logos. We collaborate with anyone who values high quality – from local startups to global giants.</span></div>
             </div>
         </div>
@@ -2481,7 +2597,7 @@
         <div class="container container-big mob-48">
             <div class="relative real-stories-head">
                 <div class="heading-without-sound">
-                    <h2 chars-split="" class="text-140-100 text-white mob-text-50">Real stories,<br/><span class="real-results-span">real results.</span></h2>
+                    <h2 chars-split="" class="text-140-100 text-white mob-text-50">True stories,<br/><span class="real-results-span">Proven results.</span></h2>
                 </div>
                 <div class="heading-with-sound">
                     <p chars-split="" class="text-140-100 text-white mob-text-50 real-stories-anim">Real stories,<br/><span class="real-results-span">real results.</span></p>
@@ -2497,174 +2613,174 @@
                         <div class="real-result-slider-block">
                             <div id="real-stories-slider" class="swiper medium-slider-wrapper real-result-swiper w-dyn-list">
                                 <div role="list" class="swiper-wrapper medium-slider w-dyn-items">
-                                    <div audio-id="caribu-audio-id" role="listitem" class="swiper-slide slide-medium real-res-slide w-dyn-item"><img src="https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68271ff54b56d89f5703f49f_content%201.webp" loading="lazy" alt="" sizes="100vw" srcset="https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68271ff54b56d89f5703f49f_content%201-p-500.webp 500w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68271ff54b56d89f5703f49f_content%201-p-800.webp 800w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68271ff54b56d89f5703f49f_content%201-p-1080.webp 1080w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68271ff54b56d89f5703f49f_content%201-p-1600.webp 1600w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68271ff54b56d89f5703f49f_content%201-p-2000.webp 2000w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68271ff54b56d89f5703f49f_content%201-p-2600.webp 2600w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68271ff54b56d89f5703f49f_content%201-p-3200.webp 3200w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68271ff54b56d89f5703f49f_content%201.webp 3360w"
+                                    <div audio-id="caribu-audio-id" role="listitem" class="swiper-slide slide-medium real-res-slide w-dyn-item"><img src="./assets/Testimonal.png" loading="lazy" alt="" sizes="100vw" srcset="./assets/Testimonal.png 500w, ./assets/Testimonal.png 800w, ./assets/Testimonal.png 1080w, ./assets/Testimonal.png 1600w, ./assets/Testimonal.png 2000w, ./assets/Testimonal.png 2600w, ./assets/Testimonal.png 3200w, ./assets/Testimonal.png 3360w"
                                             class="slider-image" />
                                         <div class="story-author">
                                             <div><img src="https://cdn.prod.website-files.com/plugins/Basic/assets/placeholder.60f9b1840c.svg" loading="lazy" alt="" class="author-ava w-condition-invisible w-dyn-bind-empty" />
                                                 <div class="author-ava-placeholder"></div>
                                             </div>
                                             <div class="story-author-details">
-                                                <div class="story-author-name">Alvaro Sabido</div>
-                                                <div class="story-author-company">Founder, Caribu</div>
+                                                <div class="story-author-name">Daniel Roberts</div>
+                                                <div class="story-author-company">CEO, NovaTech Digital(USA)</div>
                                             </div>
                                         </div>
                                         <div class="real-result-comment-wrapper">
                                             <div class="real-result-comment">
-                                                <div chars-split="" class="real-result-comment-text heading-without-sound">The team’s enthusiasm for and dedication to the project were obvious. They set up an efficient workflow, completed tasks within the day, and always delivered exceptional work.</div>
+                                                <div chars-split="" class="real-result-comment-text heading-without-sound">Obnov transformed our digital presence into something powerful and elegant. Their creative thinking, speed, and execution quality are unmatched. They don’t just design they build meaningful digital experiences.</div>
                                                 <div chars-split="" class="real-result-comment-text heading-with-sound">The team’s enthusiasm for and dedication to the project were obvious. They set up an efficient workflow, completed tasks within the day, and always delivered exceptional work.</div>
                                             </div>
                                         </div>
                                         <div class="real-res-slide-bg-video w-condition-invisible w-dyn-bind-empty w-richtext"></div>
                                     </div>
-                                    <div audio-id="resco-net-audio" role="listitem" class="swiper-slide slide-medium real-res-slide w-dyn-item"><img src="https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68272000a561f7e62720f8e1_content%202.webp" loading="lazy" alt="" sizes="100vw" srcset="https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68272000a561f7e62720f8e1_content%202-p-500.webp 500w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68272000a561f7e62720f8e1_content%202-p-800.webp 800w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68272000a561f7e62720f8e1_content%202-p-1080.webp 1080w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68272000a561f7e62720f8e1_content%202-p-1600.webp 1600w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68272000a561f7e62720f8e1_content%202-p-2000.webp 2000w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68272000a561f7e62720f8e1_content%202-p-2600.webp 2600w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68272000a561f7e62720f8e1_content%202-p-3200.webp 3200w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68272000a561f7e62720f8e1_content%202.webp 3360w"
+                                    <div audio-id="resco-net-audio" role="listitem" class="swiper-slide slide-medium real-res-slide w-dyn-item"><img src="./assets/Testimonal.png" loading="lazy" alt="" sizes="100vw" srcset="./assets/Testimonal.png 500w, ./assets/Testimonal.png 800w, ./assets/Testimonal.png 1080w, ./assets/Testimonal.png 1600w, ./assets/Testimonal.png 2000w, ./assets/Testimonal.png 2600w, ./assets/Testimonal.png 3200w, ./assets/Testimonal.png 3360w"
                                             class="slider-image" />
                                         <div class="story-author">
                                             <div><img src="https://cdn.prod.website-files.com/plugins/Basic/assets/placeholder.60f9b1840c.svg" loading="lazy" alt="" class="author-ava w-condition-invisible w-dyn-bind-empty" />
                                                 <div class="author-ava-placeholder"></div>
                                             </div>
                                             <div class="story-author-details">
-                                                <div class="story-author-name">Zuzana Barinková</div>
-                                                <div class="story-author-company">Product Manager, Resco.net</div>
+                                                <div class="story-author-name">Priya Mehra</div>
+                                                <div class="story-author-company">Product Director, NexaLabs(India)</div>
                                             </div>
                                         </div>
                                         <div class="real-result-comment-wrapper">
                                             <div class="real-result-comment">
-                                                <div chars-split="" class="real-result-comment-text heading-without-sound">We really appreciate the responsiveness and guidance throughout the entire project. Furthermore, the team’s expertise and experience in this field have made for a remarkable ongoing partnership.</div>
+                                                <div chars-split="" class="real-result-comment-text heading-without-sound">Working with Obnov was the best UI/UX decision we made. The team understood our users better than we did and delivered intuitive, high performing designs that significantly improved engagement.</div>
                                                 <div
                                                     chars-split="" class="real-result-comment-text heading-with-sound">We really appreciate the responsiveness and guidance throughout the entire project. Furthermore, the team’s expertise and experience in this field have made for a remarkable ongoing partnership.</div>
                                         </div>
                                     </div>
                                     <div class="real-res-slide-bg-video w-condition-invisible w-dyn-bind-empty w-richtext"></div>
                                 </div>
-                                <div audio-id="wearlinq-audio-id" role="listitem" class="swiper-slide slide-medium real-res-slide w-dyn-item"><img src="https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/6827200935b4bf8037944756_content%203.webp" loading="lazy" alt="" sizes="100vw" srcset="https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/6827200935b4bf8037944756_content%203-p-500.webp 500w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/6827200935b4bf8037944756_content%203-p-800.webp 800w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/6827200935b4bf8037944756_content%203-p-1080.webp 1080w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/6827200935b4bf8037944756_content%203-p-1600.webp 1600w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/6827200935b4bf8037944756_content%203-p-2000.webp 2000w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/6827200935b4bf8037944756_content%203-p-2600.webp 2600w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/6827200935b4bf8037944756_content%203-p-3200.webp 3200w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/6827200935b4bf8037944756_content%203.webp 3360w"
+                                <div audio-id="wearlinq-audio-id" role="listitem" class="swiper-slide slide-medium real-res-slide w-dyn-item"><img src="./assets/Testimonal.png" loading="lazy" alt="" sizes="100vw" srcset="./assets/Testimonal.png 500w, ./assets/Testimonal.png 800w, ./assets/Testimonal.png 1080w, ./assets/Testimonal.png 1600w, ./assets/Testimonal.png 2000w, ./assets/Testimonal.png 2600w, ./assets/Testimonal.png 3200w, ./assets/Testimonal.png 3360w"
                                         class="slider-image" />
                                     <div class="story-author">
                                         <div><img src="https://cdn.prod.website-files.com/plugins/Basic/assets/placeholder.60f9b1840c.svg" loading="lazy" alt="" class="author-ava w-condition-invisible w-dyn-bind-empty" />
                                             <div class="author-ava-placeholder"></div>
                                         </div>
                                         <div class="story-author-details">
-                                            <div class="story-author-name">Konrad Morzkowski</div>
-                                            <div class="story-author-company">CEO, Wearlinq</div>
+                                            <div class="story-author-name">Ahmed Khalid</div>
+                                            <div class="story-author-company">Managing Director, VisionX Technologies(UAE)</div>
                                         </div>
                                     </div>
                                     <div class="real-result-comment-wrapper">
                                         <div class="real-result-comment">
-                                            <div chars-split="" class="real-result-comment-text heading-without-sound">Their design skills are excellent, but their turnaround time is what sets PLATFORM apart.</div>
+                                            <div chars-split="" class="real-result-comment-text heading-without-sound">Our mobile app journey completely changed after partnering with Obnov. From concept to launch, they delivered flawlessly with innovation, precision, and outstanding technical expertise.</div>
                                             <div chars-split="" class="real-result-comment-text heading-with-sound">Their design skills are excellent, but their turnaround time is what sets PLATFORM apart.</div>
                                         </div>
                                     </div>
                                     <div class="real-res-slide-bg-video w-condition-invisible w-dyn-bind-empty w-richtext"></div>
                                 </div>
-                                <div audio-id="real-vnc-audio-id" role="listitem" class="swiper-slide slide-medium real-res-slide w-dyn-item"><img src="https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68271feffce5503ec224496a_content%204.webp" loading="lazy" alt="" sizes="100vw" srcset="https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68271feffce5503ec224496a_content%204-p-500.webp 500w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68271feffce5503ec224496a_content%204-p-800.webp 800w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68271feffce5503ec224496a_content%204-p-1080.webp 1080w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68271feffce5503ec224496a_content%204-p-1600.webp 1600w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68271feffce5503ec224496a_content%204-p-2000.webp 2000w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68271feffce5503ec224496a_content%204-p-2600.webp 2600w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68271feffce5503ec224496a_content%204-p-3200.webp 3200w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68271feffce5503ec224496a_content%204.webp 3360w"
+                                <div audio-id="real-vnc-audio-id" role="listitem" class="swiper-slide slide-medium real-res-slide w-dyn-item"><img src="./assets/Testimonal.png" loading="lazy" alt="" sizes="100vw" srcset="./assets/Testimonal.png 500w, ./assets/Testimonal.png 800w, ./assets/Testimonal.png 1080w, ./assets/Testimonal.png 1600w, ./assets/Testimonal.png 2000w, ./assets/Testimonal.png 2600w, ./assets/Testimonal.png 3200w, ./assets/Testimonal.png 3360w"
                                         class="slider-image" />
                                     <div class="story-author">
                                         <div><img src="https://cdn.prod.website-files.com/plugins/Basic/assets/placeholder.60f9b1840c.svg" loading="lazy" alt="" class="author-ava w-condition-invisible w-dyn-bind-empty" />
                                             <div class="author-ava-placeholder"></div>
                                         </div>
                                         <div class="story-author-details">
-                                            <div class="story-author-name">Adam Greenwood-Byrne</div>
-                                            <div class="story-author-company">CEO, RealVNC</div>
+                                            <div class="story-author-name">Samantha Green</div>
+                                            <div class="story-author-company">Founder & CEO, Lumara Brands(UK)</div>
                                         </div>
                                     </div>
                                     <div class="real-result-comment-wrapper">
                                         <div class="real-result-comment">
-                                            <div chars-split="" class="real-result-comment-text heading-without-sound">They&#x27;re a unique player in this space and I wouldn&#x27;t hesitate to work with them again.</div>
+                                            <div chars-split="" class="real-result-comment-text heading-without-sound">Obnov didn’t just design a brand identity they built a brand story that emotionally connects with our audience. Their strategic approach and creativity are world class.</div>
                                             <div chars-split="" class="real-result-comment-text heading-with-sound">They&#x27;re a unique player in this space and I wouldn&#x27;t hesitate to work with them again.</div>
                                         </div>
                                     </div>
                                     <div class="real-res-slide-bg-video w-condition-invisible w-dyn-bind-empty w-richtext"></div>
                                 </div>
-                                <div audio-id="skipcash-audio-id" role="listitem" class="swiper-slide slide-medium real-res-slide w-dyn-item"><img src="https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/682720e45b1a96d618d85bd5_content%205.webp" loading="lazy" alt="" sizes="100vw" srcset="https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/682720e45b1a96d618d85bd5_content%205-p-500.webp 500w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/682720e45b1a96d618d85bd5_content%205-p-800.webp 800w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/682720e45b1a96d618d85bd5_content%205-p-1080.webp 1080w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/682720e45b1a96d618d85bd5_content%205-p-1600.webp 1600w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/682720e45b1a96d618d85bd5_content%205-p-2000.webp 2000w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/682720e45b1a96d618d85bd5_content%205-p-2600.webp 2600w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/682720e45b1a96d618d85bd5_content%205-p-3200.webp 3200w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/682720e45b1a96d618d85bd5_content%205.webp 3360w"
+                                <div audio-id="skipcash-audio-id" role="listitem" class="swiper-slide slide-medium real-res-slide w-dyn-item"><img src="./assets/Testimonal.png" loading="lazy" alt="" sizes="100vw" srcset="./assets/Testimonal.png 500w, ./assets/Testimonal.png 800w, ./assets/Testimonal.png 1080w, ./assets/Testimonal.png 1600w, ./assets/Testimonal.png 2000w, ./assets/Testimonal.png 2600w, ./assets/Testimonal.png 3200w, ./assets/Testimonal.png 3360w"
                                         class="slider-image" />
                                     <div class="story-author">
                                         <div><img src="https://cdn.prod.website-files.com/plugins/Basic/assets/placeholder.60f9b1840c.svg" loading="lazy" alt="" class="author-ava w-condition-invisible w-dyn-bind-empty" />
                                             <div class="author-ava-placeholder"></div>
                                         </div>
                                         <div class="story-author-details">
-                                            <div class="story-author-name">Mohammed Aldelaimi</div>
-                                            <div class="story-author-company">Co-Founder, SkipCash</div>
+                                            <div class="story-author-name">Rohit Chopra</div>
+                                            <div class="story-author-company">Creative Head, PixelWave Studios(India)</div>
                                         </div>
                                     </div>
                                     <div class="real-result-comment-wrapper">
                                         <div class="real-result-comment">
-                                            <div chars-split="" class="real-result-comment-text heading-without-sound">They actively engage with us, which differentiates us from other companies. We feel like partners now.</div>
+                                            <div chars-split="" class="real-result-comment-text heading-without-sound">The motion graphics team at Obnov is phenomenal. They turned complex ideas into visually stunning stories that elevated our campaigns and strengthened our brand impact.</div>
                                             <div chars-split="" class="real-result-comment-text heading-with-sound">They actively engage with us, which differentiates us from other companies. We feel like partners now.</div>
                                         </div>
                                     </div>
                                     <div class="real-res-slide-bg-video w-condition-invisible w-dyn-bind-empty w-richtext"></div>
                                 </div>
-                                <div audio-id="financial-literacy-app-audio-id" role="listitem" class="swiper-slide slide-medium real-res-slide w-dyn-item"><img src="https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/682722c1e32922d55c34788a_content%206.webp" loading="lazy" alt="" sizes="100vw" srcset="https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/682722c1e32922d55c34788a_content%206-p-500.webp 500w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/682722c1e32922d55c34788a_content%206-p-800.webp 800w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/682722c1e32922d55c34788a_content%206-p-1080.webp 1080w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/682722c1e32922d55c34788a_content%206-p-1600.webp 1600w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/682722c1e32922d55c34788a_content%206-p-2000.webp 2000w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/682722c1e32922d55c34788a_content%206-p-2600.webp 2600w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/682722c1e32922d55c34788a_content%206-p-3200.webp 3200w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/682722c1e32922d55c34788a_content%206.webp 3360w"
+                                <div audio-id="financial-literacy-app-audio-id" role="listitem" class="swiper-slide slide-medium real-res-slide w-dyn-item"><img src="./assets/Testimonal.png" loading="lazy" alt="" sizes="100vw" srcset="./assets/Testimonal.png 500w, ./assets/Testimonal.png 800w, ./assets/Testimonal.png 1080w, ./assets/Testimonal.png 1600w, ./assets/Testimonal.png 2000w, ./assets/Testimonal.png 2600w, ./assets/Testimonal.png 3200w, ./assets/Testimonal.png 3360w"
                                         class="slider-image" />
                                     <div class="story-author">
                                         <div><img src="https://cdn.prod.website-files.com/plugins/Basic/assets/placeholder.60f9b1840c.svg" loading="lazy" alt="" class="author-ava w-condition-invisible w-dyn-bind-empty" />
                                             <div class="author-ava-placeholder"></div>
                                         </div>
                                         <div class="story-author-details">
-                                            <div class="story-author-name">Maxine Ryan</div>
-                                            <div class="story-author-company">Founder, Financial Literacy App</div>
+                                            <div class="story-author-name">Michael Turner</div>
+                                            <div class="story-author-company">COO, Stratline Corporation(Canada)</div>
                                         </div>
                                     </div>
                                     <div class="real-result-comment-wrapper">
                                         <div class="real-result-comment">
-                                            <div chars-split="" class="real-result-comment-text heading-without-sound">They were hyper-focused and diligent and stood out for their attention to detail.</div>
+                                            <div chars-split="" class="real-result-comment-text heading-without-sound">Obnov delivered a stunning, high-performing website that truly represents who we are as a brand. Their professionalism, attention to detail, and commitment to excellence are exceptional.</div>
                                             <div chars-split="" class="real-result-comment-text heading-with-sound">They were hyper-focused and diligent and stood out for their attention to detail.</div>
                                         </div>
                                     </div>
                                     <div class="real-res-slide-bg-video w-condition-invisible w-dyn-bind-empty w-richtext"></div>
                                 </div>
-                                <div audio-id="sports-investment-app-audio-id" role="listitem" class="swiper-slide slide-medium real-res-slide w-dyn-item"><img src="https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68272305ffe3c2852acbe7c5_content%207.webp" loading="lazy" alt="" sizes="100vw" srcset="https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68272305ffe3c2852acbe7c5_content%207-p-500.webp 500w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68272305ffe3c2852acbe7c5_content%207-p-800.webp 800w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68272305ffe3c2852acbe7c5_content%207-p-1080.webp 1080w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68272305ffe3c2852acbe7c5_content%207-p-1600.webp 1600w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68272305ffe3c2852acbe7c5_content%207-p-2000.webp 2000w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68272305ffe3c2852acbe7c5_content%207-p-2600.webp 2600w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68272305ffe3c2852acbe7c5_content%207-p-3200.webp 3200w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68272305ffe3c2852acbe7c5_content%207.webp 3360w"
+                                <div audio-id="sports-investment-app-audio-id" role="listitem" class="swiper-slide slide-medium real-res-slide w-dyn-item"><img src="./assets/Testimonal.png" loading="lazy" alt="" sizes="100vw" srcset="./assets/Testimonal.png 500w, ./assets/Testimonal.png 800w, ./assets/Testimonal.png 1080w, ./assets/Testimonal.png 1600w, ./assets/Testimonal.png 2000w, ./assets/Testimonal.png 2600w, ./assets/Testimonal.png 3200w, ./assets/Testimonal.png 3360w"
                                         class="slider-image" />
                                     <div class="story-author">
                                         <div><img src="https://cdn.prod.website-files.com/plugins/Basic/assets/placeholder.60f9b1840c.svg" loading="lazy" alt="" class="author-ava w-condition-invisible w-dyn-bind-empty" />
                                             <div class="author-ava-placeholder"></div>
                                         </div>
                                         <div class="story-author-details">
-                                            <div class="story-author-name">John V. Culver</div>
-                                            <div class="story-author-company">CEO, Sports Investment App</div>
+                                            <div class="story-author-name">Dr Ananya Krishnan</div>
+                                            <div class="story-author-company">Director Innovation & Technology, TechSphere Solutions(India)</div>
                                         </div>
                                     </div>
                                     <div class="real-result-comment-wrapper">
                                         <div class="real-result-comment">
-                                            <div chars-split="" class="real-result-comment-text heading-without-sound">The clean, modern design arrived on time and met praise from internal and external stakeholders. Timely delivery, technical expertise, and professionalism are hallmarks of PLATFORM’s work.</div>
+                                            <div chars-split="" class="real-result-comment-text heading-without-sound">Integrating AI into our business processes felt seamless with Obnov. Their understanding of technology, strategy, and execution helped us automate, scale, and innovate faster than expected.</div>
                                             <div chars-split=""
                                                 class="real-result-comment-text heading-with-sound">The clean, modern design arrived on time and met praise from internal and external stakeholders. Timely delivery, technical expertise, and professionalism are hallmarks of PLATFORM’s work.</div>
                                         </div>
                                     </div>
                                     <div class="real-res-slide-bg-video w-condition-invisible w-dyn-bind-empty w-richtext"></div>
                                 </div>
-                                <div audio-id="leaf-audio-id" role="listitem" class="swiper-slide slide-medium real-res-slide w-dyn-item"><img src="https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/682723438244284e23c48925_content%208.webp" loading="lazy" alt="" sizes="100vw" srcset="https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/682723438244284e23c48925_content%208-p-500.webp 500w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/682723438244284e23c48925_content%208-p-800.webp 800w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/682723438244284e23c48925_content%208-p-1080.webp 1080w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/682723438244284e23c48925_content%208-p-1600.webp 1600w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/682723438244284e23c48925_content%208-p-2000.webp 2000w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/682723438244284e23c48925_content%208-p-2600.webp 2600w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/682723438244284e23c48925_content%208-p-3200.webp 3200w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/682723438244284e23c48925_content%208.webp 3360w"
+                                <div audio-id="leaf-audio-id" role="listitem" class="swiper-slide slide-medium real-res-slide w-dyn-item"><img src="./assets/Testimonal.png" loading="lazy" alt="" sizes="100vw" srcset="./assets/Testimonal.png 500w, ./assets/Testimonal.png 800w, ./assets/Testimonal.png 1080w, ./assets/Testimonal.png 1600w, ./assets/Testimonal.png 2000w, ./assets/Testimonal.png 2600w, ./assets/Testimonal.png 3200w, ./assets/Testimonal.png 3360w"
                                         class="slider-image" />
                                     <div class="story-author">
                                         <div><img src="https://cdn.prod.website-files.com/plugins/Basic/assets/placeholder.60f9b1840c.svg" loading="lazy" alt="" class="author-ava w-condition-invisible w-dyn-bind-empty" />
                                             <div class="author-ava-placeholder"></div>
                                         </div>
                                         <div class="story-author-details">
-                                            <div class="story-author-name">Michal Kovacs</div>
-                                            <div class="story-author-company">Co-founder, LEAF</div>
+                                            <div class="story-author-name">Lucas Fernandez</div>
+                                            <div class="story-author-company">CEO, Altura Systems(Spain)</div>
                                         </div>
                                     </div>
                                     <div class="real-result-comment-wrapper">
                                         <div class="real-result-comment">
-                                            <div chars-split="" class="real-result-comment-text heading-without-sound">They were able to do work that our IT team told us was impossible.</div>
+                                            <div chars-split="" class="real-result-comment-text heading-without-sound">Obnov thinks beyond design. They think business, users, impact, and future growth. Their product design mindset helped us launch faster and smarter.</div>
                                             <div chars-split="" class="real-result-comment-text heading-with-sound">They were able to do work that our IT team told us was impossible.</div>
                                         </div>
                                     </div>
                                     <div class="real-res-slide-bg-video w-condition-invisible w-dyn-bind-empty w-richtext"></div>
                                 </div>
-                                <div audio-id="corvin-audio-id" role="listitem" class="swiper-slide slide-medium real-res-slide w-dyn-item"><img src="https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68272380ccd07135e49c67c6_content%209.webp" loading="lazy" alt="" sizes="100vw" srcset="https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68272380ccd07135e49c67c6_content%209-p-500.webp 500w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68272380ccd07135e49c67c6_content%209-p-800.webp 800w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68272380ccd07135e49c67c6_content%209-p-1080.webp 1080w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68272380ccd07135e49c67c6_content%209-p-1600.webp 1600w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68272380ccd07135e49c67c6_content%209-p-2000.webp 2000w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68272380ccd07135e49c67c6_content%209-p-2600.webp 2600w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68272380ccd07135e49c67c6_content%209-p-3200.webp 3200w, https://cdn.prod.website-files.com/6754363d05f36c5dddc95695/68272380ccd07135e49c67c6_content%209.webp 3360w"
+                                <div audio-id="corvin-audio-id" role="listitem" class="swiper-slide slide-medium real-res-slide w-dyn-item"><img src="./assets/Testimonal.png" loading="lazy" alt="" sizes="100vw" srcset="./assets/Testimonal.png 500w, ./assets/Testimonal.png 800w, ./assets/Testimonal.png 1080w, ./assets/Testimonal.png 1600w, ./assets/Testimonal.png 2000w, ./assets/Testimonal.png 2600w, ./assets/Testimonal.png 3200w, ./assets/Testimonal.png 3360w"
                                         class="slider-image" />
                                     <div class="story-author">
                                         <div><img src="https://cdn.prod.website-files.com/plugins/Basic/assets/placeholder.60f9b1840c.svg" loading="lazy" alt="" class="author-ava w-condition-invisible w-dyn-bind-empty" />
                                             <div class="author-ava-placeholder"></div>
                                         </div>
                                         <div class="story-author-details">
-                                            <div class="story-author-name">Michal Hajek</div>
-                                            <div class="story-author-company">Head of Marketing, CORWIN</div>
+                                            <div class="story-author-name">Neha Arora</div>
+                                            <div class="story-author-company">Managing Director, Orion Enterprises(India)</div>
                                         </div>
                                     </div>
                                     <div class="real-result-comment-wrapper">
                                         <div class="real-result-comment">
-                                            <div chars-split="" class="real-result-comment-text heading-without-sound">PLATFORM offered a highly professional, prompt, and patient team. Honest and creative from start to finish.</div>
+                                            <div chars-split="" class="real-result-comment-text heading-without-sound">Obnov is not just an agency they are true partners. Strategic, creative, reliable, and incredibly talented. They have set a new benchmark for quality and professionalism.</div>
                                             <div chars-split="" class="real-result-comment-text heading-with-sound">PLATFORM offered a highly professional, prompt, and patient team. Honest and creative from start to finish.</div>
                                         </div>
                                     </div>
@@ -2696,7 +2812,7 @@
                 <div class="relative">
                     <div class="from-humans-text-wrapper">
                         <div class="heading-without-sound">
-                            <div chars-split="" text-split="" class="text-64-125 text-base-gray">We&#x27;re real people dedicated to helping others achieve great things. We value and respect everyone we work with, and we&#x27;re grateful that what we love doing also pays our bills.</div>
+                            <div chars-split="" text-split="" class="text-64-125 text-base-gray">We&#x27;re real people professionals committed to helping others achieve greatness daily. We honour and appreciate everyone we collaborate with, and we&#x27;re thankful that our passion truly supports our lives every day.</div>
                         </div>
                         <div class="heading-with-sound">
                             <div chars-split="" class="text-64-125 text-base-gray">We&#x27;re real people dedicated to helping others achieve great things. We value and respect everyone we work with, and we&#x27;re grateful that what we love doing also pays our bills.</div>
@@ -2712,29 +2828,29 @@
                         <div class="scrollable-body">
                             <div class="scrollable-screen-1">
                                 <div class="scrollable-column-1">
-                                    <div class="scroll-image-wrapper-1 scene-1-img"><img src="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67fb8f6d286c19f6c06463c3_team-img-1.webp" loading="eager" sizes="(max-width: 1600px) 100vw, 1600px" srcset="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67fb8f6d286c19f6c06463c3_team-img-1-p-500.webp 500w, https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67fb8f6d286c19f6c06463c3_team-img-1-p-800.webp 800w, https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67fb8f6d286c19f6c06463c3_team-img-1-p-1080.webp 1080w, https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67fb8f6d286c19f6c06463c3_team-img-1.webp 1600w"
+                                    <div class="scroll-image-wrapper-1 scene-1-img"><img src="./assets/Obnov image 1.png" loading="eager" sizes="(max-width: 1600px) 100vw, 1600px" srcset="./assets/Obnov image 1.png 500w, ./assets/Obnov image 1.png 800w, ./assets/Obnov image 1.png 1080w, ./assets/Obnov image 1.png 1600w"
                                             alt="" class="scroll-image-1" /></div>
-                                    <div class="scroll-image-wrapper-2 scene-1-img"><img src="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67ab4f8dd25d35b27b7d7494_image-2.jpg" loading="eager" sizes="(max-width: 876px) 100vw, 876px" srcset="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67ab4f8dd25d35b27b7d7494_image-2-p-500.jpg 500w, https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67ab4f8dd25d35b27b7d7494_image-2-p-800.jpg 800w, https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67ab4f8dd25d35b27b7d7494_image-2.jpg 876w"
+                                    <div class="scroll-image-wrapper-2 scene-1-img"><img src="./assets/Obnov image 2.png" loading="eager" sizes="(max-width: 876px) 100vw, 876px" srcset="./assets/Obnov image 2.png 500w, ./assets/Obnov image 2.png 800w, ./assets/Obnov image 2.png 876w"
                                             alt="" class="scroll-image-2" /></div>
                                 </div>
                                 <div id="w-node-_18811341-1e93-dd94-0a3a-014d2c1a0aae-badfc64d" class="scrollable-column-2">
                                     <div class="scroll-image-3 scene-1-img"></div>
                                 </div>
                                 <div class="scrollable-column-3">
-                                    <div class="scroll-image-wrapper-4 scene-1-img"><img src="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67fb8f39b148406866a4bd0b_image.webp" loading="eager" sizes="(max-width: 800px) 100vw, 800px" srcset="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67fb8f39b148406866a4bd0b_image-p-500.webp 500w, https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67fb8f39b148406866a4bd0b_image.webp 800w"
+                                    <div class="scroll-image-wrapper-4 scene-1-img"><img src="./assets/Obnov image 3.png" loading="eager" sizes="(max-width: 800px) 100vw, 800px" srcset="./assets/Obnov image 3.png 500w, ./assets/Obnov image 3.png 800w"
                                             alt="" class="scroll-image-4" /></div>
-                                    <div class="scroll-image-wrapper-5 scene-1-img"><img src="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67b3a234f963a43e9ff4260c_image33.jpg" loading="eager" sizes="(max-width: 680px) 100vw, 680px" srcset="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67b3a234f963a43e9ff4260c_image33-p-500.jpg 500w, https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67b3a234f963a43e9ff4260c_image33.jpg 680w"
+                                    <div class="scroll-image-wrapper-5 scene-1-img"><img src="./assets/Obnov image 4.png" loading="eager" sizes="(max-width: 680px) 100vw, 680px" srcset="./assets/Obnov image 4.png 500w, ./assets/Obnov image 4.png 680w"
                                             alt="" class="scroll-image-5" /></div>
                                 </div>
                             </div>
-                            <div class="scrollable-screen-2"><img src="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67fb91aacad347c3933df245_Group%201117.webp" loading="eager" sizes="(max-width: 1600px) 100vw, 1600px" srcset="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67fb91aacad347c3933df245_Group%201117-p-500.webp 500w, https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67fb91aacad347c3933df245_Group%201117-p-800.webp 800w, https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67fb91aacad347c3933df245_Group%201117-p-1080.webp 1080w, https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67fb91aacad347c3933df245_Group%201117.webp 1600w"
-                                    alt="" class="scroll-image-sec-1 scene-2-img" /><img src="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67fb911ef233a60a03d14800_Group%201118.webp" loading="eager" sizes="(max-width: 1600px) 100vw, 1600px"
-                                    srcset="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67fb911ef233a60a03d14800_Group%201118-p-500.webp 500w, https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67fb911ef233a60a03d14800_Group%201118-p-800.webp 800w, https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67fb911ef233a60a03d14800_Group%201118-p-1080.webp 1080w, https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67fb911ef233a60a03d14800_Group%201118.webp 1600w"
-                                    alt="" class="scroll-image-sec-2 scene-2-img" /><img src="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67ab4f8cbe1ee6b64b9486b6_image-6.jpg" loading="eager" sizes="(max-width: 598px) 100vw, 598px" srcset="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67ab4f8cbe1ee6b64b9486b6_image-6-p-500.jpg 500w, https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67ab4f8cbe1ee6b64b9486b6_image-6.jpg 598w"
-                                    alt="" class="scroll-image-sec-3 scene-2-img" /><img src="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67fb939d998436ceed4894cf_J17A3061%20(2)%201.webp" loading="eager" sizes="(max-width: 1600px) 100vw, 1600px"
-                                    srcset="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67fb939d998436ceed4894cf_J17A3061%20(2)%201-p-500.webp 500w, https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67fb939d998436ceed4894cf_J17A3061%20(2)%201-p-800.webp 800w, https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67fb939d998436ceed4894cf_J17A3061%20(2)%201-p-1080.webp 1080w, https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67fb939d998436ceed4894cf_J17A3061%20(2)%201.webp 1600w"
-                                    alt="" class="scroll-image-sec-1 scene-3-img" /><img src="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67fb9d0f2905b51bcfec093b_Group%201115.webp" loading="eager" sizes="(max-width: 1600px) 100vw, 1600px"
-                                    srcset="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67fb9d0f2905b51bcfec093b_Group%201115-p-500.webp 500w, https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67fb9d0f2905b51bcfec093b_Group%201115-p-800.webp 800w, https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67fb9d0f2905b51bcfec093b_Group%201115-p-1080.webp 1080w, https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67fb9d0f2905b51bcfec093b_Group%201115.webp 1600w"
+                            <div class="scrollable-screen-2"><img src="./assets/Obnov image 5.png" loading="eager" sizes="(max-width: 1600px) 100vw, 1600px" srcset="./assets/Obnov image 5.png 500w, ./assets/Obnov image 5.png 800w, ./assets/Obnov image 5.png 1080w, ./assets/Obnov image 5.png 1600w"
+                                    alt="" class="scroll-image-sec-1 scene-2-img" /><img src="./assets/Obnov image 6.png" loading="eager" sizes="(max-width: 1600px) 100vw, 1600px"
+                                    srcset="./assets/Obnov image 6.png 500w, ./assets/Obnov image 6.png 800w, ./assets/Obnov image 6.png 1080w, ./assets/Obnov image 6.png 1600w"
+                                    alt="" class="scroll-image-sec-2 scene-2-img" /><img src="./assets/Obnov image 7.png" loading="eager" sizes="(max-width: 598px) 100vw, 598px" srcset="./assets/Obnov image 7.png 500w, ./assets/Obnov image 7.png 598w"
+                                    alt="" class="scroll-image-sec-3 scene-2-img" /><img src="./assets/Obnov image 8.png" loading="eager" sizes="(max-width: 1600px) 100vw, 1600px"
+                                    srcset="./assets/Obnov image 8.png 500w, ./assets/Obnov image 8.png 800w, ./assets/Obnov image 8.png 1080w, ./assets/Obnov image 8.png 1600w"
+                                    alt="" class="scroll-image-sec-1 scene-3-img" /><img src="./assets/Obnov image 9.png" loading="eager" sizes="(max-width: 1600px) 100vw, 1600px"
+                                    srcset="./assets/Obnov image 9.png 500w, ./assets/Obnov image 9.png 800w, ./assets/Obnov image 9.png 1080w, ./assets/Obnov image 9.png 1600w"
                                     alt="" class="scroll-image-sec-2 scene-3-img" /><img src="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67fb9bfcae7be5ea466fd243_Group%201122.webp" loading="eager" sizes="(max-width: 1600px) 100vw, 1600px"
                                     srcset="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67fb9bfcae7be5ea466fd243_Group%201122-p-500.webp 500w, https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67fb9bfcae7be5ea466fd243_Group%201122-p-800.webp 800w, https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67fb9bfcae7be5ea466fd243_Group%201122-p-1080.webp 1080w, https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67fb9bfcae7be5ea466fd243_Group%201122.webp 1600w"
                                     alt="" class="scroll-image-sec-3 scene-3-img" /><img src="https://cdn.prod.website-files.com/6753439d3da31c3534ed228c/67fb961ea7124abc1984ac2b_Group%201121.webp" loading="eager" sizes="(max-width: 1600px) 100vw, 1600px"
@@ -2756,6 +2872,7 @@
                                     <p chars-split="" class="text-140-100 text-white mob-text-50 heading-with-sound">Following our core founding principle. </p>
                                 </div>
                                 <div class="brand-shape-wrapper"></div>
+                                
                             </div>
                         </div>
                     </div>
@@ -2767,8 +2884,7 @@
         <div id="we-prioritize-text-section" class="section pt-80 bg-black we-prio-section">
             <div class="container">
                 <div class="relative prio-text-wrapper">
-                    <div id="prioritize-text" chars-split="" class="text-80-125 text-base-gray heading-without-sound">We prioritize your needs over ours, knowing that your success inherently leads to ours. This isn&#x27;t just a cliché – it&#x27;s a foundational principle proven through 20 years of experience. We&#x27;re committed to supporting your
-                        journey every step of the way, ensuring that when you thrive, we all do.</div>
+                    <div id="prioritize-text" chars-split="" class="text-80-125 text-base-gray heading-without-sound">We place your goals above ours, understanding that your achievements naturally become ours too. This isn&#x27;t empty rhetoric; it&#x27;s a core belief validated by twenty years of proven expertise globally. We remain dedicated to guiding your journey at every moment, making sure that when you flourish, we all prosper.</div>
                     <div chars-split="" class="text-80-125 text-base-gray heading-with-sound">We prioritize your needs over ours, knowing that your success inherently leads to ours. This isn&#x27;t just a cliché – it&#x27;s a foundational principle proven through 20 years of experience. We&#x27;re committed to supporting your
                         journey every step of the way, ensuring that when you thrive, we all do.</div>
                 </div>
@@ -2786,7 +2902,7 @@
                     </div>
                     <div class="magic-body">
                         <div class="relative footer-text-1">
-                            <div chars-split="" class="text-white text-base-regular-100 heading-without-sound">Ultimately, it&#x27;s not a</div>
+                            <div chars-split="" class="text-white text-base-regular-100 heading-without-sound">Ultimately, it&#x27;s never about</div>
                             <div chars-split="" class="text-white text-base-regular-100 heading-with-sound">Ultimately, it&#x27;s not a</div>
                         </div>
                         <div class="relative footer-text-2">
@@ -2794,7 +2910,7 @@
                             <div chars-split="" class="text-200 text-white heading-with-sound">magic.</div>
                         </div>
                         <div class="relative footer-text-3">
-                            <div chars-split="" class="text-white text-base-regular-100 mt-40px heading-without-sound">It&#x27;s all skill, experience,<br/>and dedication.</div>
+                            <div chars-split="" class="text-white text-base-regular-100 mt-40px heading-without-sound">It&#x27;s pure expertise, experience,<br/>and dedication.</div>
                             <div chars-split="" class="text-white text-base-regular-100 mt-40px heading-with-sound">It&#x27;s all skill, experience,<br/>and dedication.</div>
                         </div>
                     </div>
